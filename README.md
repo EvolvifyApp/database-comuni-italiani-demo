@@ -1,6 +1,6 @@
-# Database Comuni Italiani (v2026.12.001)
+# Database Comuni Italiani (v2026.12.002)
 
-**Rilascio:** 07 Dicembre 2026
+**Rilascio:** 14 Dicembre 2026
 **Manutentore:** [Evolvify](https://databasecomuniitaliani.it)
 **Contatto:** https://databasecomuniitaliani.it/contatti
 
