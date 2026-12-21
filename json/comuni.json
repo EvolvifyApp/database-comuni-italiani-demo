@@ -255,9 +255,9 @@
         ],
         "popolazione": {
             "comune_istat": 49001,
-            "popolazione_maschile": 1613,
-            "popolazione_femminile": 1559,
-            "popolazione_totale": 3172,
+            "popolazione_maschile": 1611,
+            "popolazione_femminile": 1558,
+            "popolazione_totale": 3169,
             "densita_abitativa": 48.38,
             "grado_urbanizzazione": 3
         },
@@ -447,22 +447,22 @@
             "classe_oltre_120000_ammontare": 4496888,
             "reddito_complessivo_medio": 22770,
             "reddito_imponibile_medio": 21709,
-            "reddito_per_abitante": 17688
+            "reddito_per_abitante": 17705
         },
         "demografia": {
             "comune_istat": 49001,
             "data_riferimento": "2026-01-01",
             "eta_media": 49.1,
             "popolazione_0_14": 361,
-            "popolazione_15_64": 1923,
-            "popolazione_65_oltre": 888,
-            "popolazione_80_oltre": 273,
-            "indice_vecchiaia": 246,
-            "indice_dipendenza": 65,
-            "anno_famiglie": 2024,
-            "famiglie": 1443,
-            "popolazione_in_famiglia": 3162,
-            "componenti_medi_famiglia": 2.19
+            "popolazione_15_64": 1928,
+            "popolazione_65_oltre": 880,
+            "popolazione_80_oltre": 266,
+            "indice_vecchiaia": 243.8,
+            "indice_dipendenza": 64.4,
+            "anno_famiglie": 2025,
+            "famiglie": 1450,
+            "popolazione_in_famiglia": 3158,
+            "componenti_medi_famiglia": 2.18
         },
         "agevolazioni": {
             "comune_istat": 49001,
@@ -866,9 +866,9 @@
         ],
         "popolazione": {
             "comune_istat": 49002,
-            "popolazione_maschile": 5914,
-            "popolazione_femminile": 6321,
-            "popolazione_totale": 12235,
+            "popolazione_maschile": 5926,
+            "popolazione_femminile": 6331,
+            "popolazione_totale": 12257,
             "densita_abitativa": 147.71,
             "grado_urbanizzazione": 2
         },
@@ -1058,21 +1058,21 @@
             "classe_oltre_120000_ammontare": 11532072,
             "reddito_complessivo_medio": 23236,
             "reddito_imponibile_medio": 22203,
-            "reddito_per_abitante": 18291
+            "reddito_per_abitante": 18258
         },
         "demografia": {
             "comune_istat": 49002,
             "data_riferimento": "2026-01-01",
             "eta_media": 50.8,
-            "popolazione_0_14": 1125,
-            "popolazione_15_64": 7392,
-            "popolazione_65_oltre": 3718,
-            "popolazione_80_oltre": 1305,
-            "indice_vecchiaia": 330.5,
-            "indice_dipendenza": 65.5,
-            "anno_famiglie": 2024,
-            "famiglie": 5750,
-            "popolazione_in_famiglia": 12266,
+            "popolazione_0_14": 1112,
+            "popolazione_15_64": 7411,
+            "popolazione_65_oltre": 3734,
+            "popolazione_80_oltre": 1284,
+            "indice_vecchiaia": 335.8,
+            "indice_dipendenza": 65.4,
+            "anno_famiglie": 2025,
+            "famiglie": 5735,
+            "popolazione_in_famiglia": 12223,
             "componenti_medi_famiglia": 2.13
         },
         "agevolazioni": {
@@ -1397,9 +1397,9 @@
         ],
         "popolazione": {
             "comune_istat": 49003,
-            "popolazione_maschile": 2326,
-            "popolazione_femminile": 2303,
-            "popolazione_totale": 4629,
+            "popolazione_maschile": 2330,
+            "popolazione_femminile": 2300,
+            "popolazione_totale": 4630,
             "densita_abitativa": 83.37,
             "grado_urbanizzazione": 3
         },
@@ -1589,22 +1589,22 @@
             "classe_oltre_120000_ammontare": null,
             "reddito_complessivo_medio": 23244,
             "reddito_imponibile_medio": 20997,
-            "reddito_per_abitante": 18895
+            "reddito_per_abitante": 18891
         },
         "demografia": {
             "comune_istat": 49003,
             "data_riferimento": "2026-01-01",
             "eta_media": 49.6,
-            "popolazione_0_14": 439,
-            "popolazione_15_64": 2933,
-            "popolazione_65_oltre": 1257,
+            "popolazione_0_14": 435,
+            "popolazione_15_64": 2949,
+            "popolazione_65_oltre": 1246,
             "popolazione_80_oltre": 407,
-            "indice_vecchiaia": 286.3,
-            "indice_dipendenza": 57.8,
-            "anno_famiglie": 2024,
-            "famiglie": 2427,
-            "popolazione_in_famiglia": 4647,
-            "componenti_medi_famiglia": 1.91
+            "indice_vecchiaia": 286.4,
+            "indice_dipendenza": 57,
+            "anno_famiglie": 2025,
+            "famiglie": 2439,
+            "popolazione_in_famiglia": 4620,
+            "componenti_medi_famiglia": 1.89
         },
         "agevolazioni": {
             "comune_istat": 49003,
@@ -1984,9 +1984,9 @@
         ],
         "popolazione": {
             "comune_istat": 49004,
-            "popolazione_maschile": 1974,
+            "popolazione_maschile": 1980,
             "popolazione_femminile": 1996,
-            "popolazione_totale": 3970,
+            "popolazione_totale": 3976,
             "densita_abitativa": 100.13,
             "grado_urbanizzazione": 3
         },
@@ -2176,22 +2176,22 @@
             "classe_oltre_120000_ammontare": 10327408,
             "reddito_complessivo_medio": 26468,
             "reddito_imponibile_medio": 23183,
-            "reddito_per_abitante": 20114
+            "reddito_per_abitante": 20084
         },
         "demografia": {
             "comune_istat": 49004,
             "data_riferimento": "2026-01-01",
-            "eta_media": 48.7,
-            "popolazione_0_14": 419,
-            "popolazione_15_64": 2507,
-            "popolazione_65_oltre": 1044,
-            "popolazione_80_oltre": 304,
-            "indice_vecchiaia": 249.2,
-            "indice_dipendenza": 58.4,
-            "anno_famiglie": 2024,
-            "famiglie": 2096,
-            "popolazione_in_famiglia": 3959,
-            "componenti_medi_famiglia": 1.89
+            "eta_media": 49,
+            "popolazione_0_14": 417,
+            "popolazione_15_64": 2502,
+            "popolazione_65_oltre": 1057,
+            "popolazione_80_oltre": 307,
+            "indice_vecchiaia": 253.5,
+            "indice_dipendenza": 58.9,
+            "anno_famiglie": 2025,
+            "famiglie": 2092,
+            "popolazione_in_famiglia": 3973,
+            "componenti_medi_famiglia": 1.9
         },
         "agevolazioni": {
             "comune_istat": 49004,
@@ -2324,9 +2324,9 @@
         ],
         "popolazione": {
             "comune_istat": 49005,
-            "popolazione_maschile": 186,
-            "popolazione_femminile": 161,
-            "popolazione_totale": 347,
+            "popolazione_maschile": 188,
+            "popolazione_femminile": 160,
+            "popolazione_totale": 348,
             "densita_abitativa": 18.49,
             "grado_urbanizzazione": 3
         },
@@ -2516,22 +2516,22 @@
             "classe_oltre_120000_ammontare": null,
             "reddito_complessivo_medio": 26337,
             "reddito_imponibile_medio": 24736,
-            "reddito_per_abitante": 22086
+            "reddito_per_abitante": 22023
         },
         "demografia": {
             "comune_istat": 49005,
             "data_riferimento": "2026-01-01",
-            "eta_media": 53.4,
-            "popolazione_0_14": 19,
-            "popolazione_15_64": 211,
-            "popolazione_65_oltre": 117,
-            "popolazione_80_oltre": 27,
-            "indice_vecchiaia": 615.8,
-            "indice_dipendenza": 64.5,
-            "anno_famiglie": 2024,
-            "famiglie": 238,
-            "popolazione_in_famiglia": 358,
-            "componenti_medi_famiglia": 1.5
+            "eta_media": 53,
+            "popolazione_0_14": 21,
+            "popolazione_15_64": 217,
+            "popolazione_65_oltre": 110,
+            "popolazione_80_oltre": 23,
+            "indice_vecchiaia": 523.8,
+            "indice_dipendenza": 60.4,
+            "anno_famiglie": 2025,
+            "famiglie": 235,
+            "popolazione_in_famiglia": 348,
+            "componenti_medi_famiglia": 1.48
         },
         "agevolazioni": {
             "comune_istat": 49005,
@@ -2904,9 +2904,9 @@
         ],
         "popolazione": {
             "comune_istat": 49006,
-            "popolazione_maschile": 4274,
-            "popolazione_femminile": 4365,
-            "popolazione_totale": 8639,
+            "popolazione_maschile": 4263,
+            "popolazione_femminile": 4358,
+            "popolazione_totale": 8621,
             "densita_abitativa": 60.66,
             "grado_urbanizzazione": 3
         },
@@ -3096,21 +3096,21 @@
             "classe_oltre_120000_ammontare": 12167402,
             "reddito_complessivo_medio": 23280,
             "reddito_imponibile_medio": 21809,
-            "reddito_per_abitante": 18556
+            "reddito_per_abitante": 18595
         },
         "demografia": {
             "comune_istat": 49006,
             "data_riferimento": "2026-01-01",
-            "eta_media": 49.1,
-            "popolazione_0_14": 924,
-            "popolazione_15_64": 5279,
-            "popolazione_65_oltre": 2436,
-            "popolazione_80_oltre": 808,
-            "indice_vecchiaia": 263.6,
-            "indice_dipendenza": 63.6,
-            "anno_famiglie": 2024,
-            "famiglie": 4213,
-            "popolazione_in_famiglia": 8630,
+            "eta_media": 49.3,
+            "popolazione_0_14": 923,
+            "popolazione_15_64": 5241,
+            "popolazione_65_oltre": 2457,
+            "popolazione_80_oltre": 800,
+            "indice_vecchiaia": 266.2,
+            "indice_dipendenza": 64.5,
+            "anno_famiglie": 2025,
+            "famiglie": 4205,
+            "popolazione_in_famiglia": 8619,
             "componenti_medi_famiglia": 2.05
         },
         "agevolazioni": {
@@ -4179,9 +4179,9 @@
         ],
         "popolazione": {
             "comune_istat": 49007,
-            "popolazione_maschile": 13434,
-            "popolazione_femminile": 14588,
-            "popolazione_totale": 28022,
+            "popolazione_maschile": 13444,
+            "popolazione_femminile": 14579,
+            "popolazione_totale": 28023,
             "densita_abitativa": 658.11,
             "grado_urbanizzazione": 2
         },
@@ -4371,22 +4371,22 @@
             "classe_oltre_120000_ammontare": null,
             "reddito_complessivo_medio": 25218,
             "reddito_imponibile_medio": 23998,
-            "reddito_per_abitante": 19130
+            "reddito_per_abitante": 19129
         },
         "demografia": {
             "comune_istat": 49007,
             "data_riferimento": "2026-01-01",
-            "eta_media": 49.1,
-            "popolazione_0_14": 2944,
-            "popolazione_15_64": 17156,
-            "popolazione_65_oltre": 7922,
-            "popolazione_80_oltre": 2589,
-            "indice_vecchiaia": 269.1,
-            "indice_dipendenza": 63.3,
-            "anno_famiglie": 2024,
-            "famiglie": 13116,
-            "popolazione_in_famiglia": 27962,
-            "componenti_medi_famiglia": 2.13
+            "eta_media": 49.2,
+            "popolazione_0_14": 2952,
+            "popolazione_15_64": 17085,
+            "popolazione_65_oltre": 7986,
+            "popolazione_80_oltre": 2603,
+            "indice_vecchiaia": 270.5,
+            "indice_dipendenza": 64,
+            "anno_famiglie": 2025,
+            "famiglie": 13177,
+            "popolazione_in_famiglia": 27897,
+            "componenti_medi_famiglia": 2.12
         },
         "agevolazioni": {
             "comune_istat": 49007,
@@ -5014,9 +5014,9 @@
         ],
         "popolazione": {
             "comune_istat": 49008,
-            "popolazione_maschile": 8034,
-            "popolazione_femminile": 8356,
-            "popolazione_totale": 16390,
+            "popolazione_maschile": 8018,
+            "popolazione_femminile": 8341,
+            "popolazione_totale": 16359,
             "densita_abitativa": 152.03,
             "grado_urbanizzazione": 3
         },
@@ -5206,22 +5206,22 @@
             "classe_oltre_120000_ammontare": null,
             "reddito_complessivo_medio": 25254,
             "reddito_imponibile_medio": 24520,
-            "reddito_per_abitante": 18659
+            "reddito_per_abitante": 18694
         },
         "demografia": {
             "comune_istat": 49008,
             "data_riferimento": "2026-01-01",
-            "eta_media": 48.1,
-            "popolazione_0_14": 1840,
-            "popolazione_15_64": 10254,
-            "popolazione_65_oltre": 4296,
-            "popolazione_80_oltre": 1296,
-            "indice_vecchiaia": 233.5,
-            "indice_dipendenza": 59.8,
-            "anno_famiglie": 2024,
-            "famiglie": 7316,
-            "popolazione_in_famiglia": 16326,
-            "componenti_medi_famiglia": 2.23
+            "eta_media": 48,
+            "popolazione_0_14": 1859,
+            "popolazione_15_64": 10249,
+            "popolazione_65_oltre": 4251,
+            "popolazione_80_oltre": 1286,
+            "indice_vecchiaia": 228.7,
+            "indice_dipendenza": 59.6,
+            "anno_famiglie": 2025,
+            "famiglie": 7315,
+            "popolazione_in_famiglia": 16271,
+            "componenti_medi_famiglia": 2.22
         },
         "agevolazioni": {
             "comune_istat": 49008,
@@ -6230,9 +6230,9 @@
         ],
         "popolazione": {
             "comune_istat": 49009,
-            "popolazione_maschile": 73718,
-            "popolazione_femminile": 78733,
-            "popolazione_totale": 152451,
+            "popolazione_maschile": 73843,
+            "popolazione_femminile": 78927,
+            "popolazione_totale": 152770,
             "densita_abitativa": 1457.64,
             "grado_urbanizzazione": 1
         },
@@ -6422,22 +6422,22 @@
             "classe_oltre_120000_ammontare": 260995855,
             "reddito_complessivo_medio": 27402,
             "reddito_imponibile_medio": 26527,
-            "reddito_per_abitante": 20076
+            "reddito_per_abitante": 20034
         },
         "demografia": {
             "comune_istat": 49009,
             "data_riferimento": "2026-01-01",
             "eta_media": 49,
-            "popolazione_0_14": 16084,
-            "popolazione_15_64": 93523,
-            "popolazione_65_oltre": 42844,
-            "popolazione_80_oltre": 14288,
-            "indice_vecchiaia": 266.4,
+            "popolazione_0_14": 16102,
+            "popolazione_15_64": 93734,
+            "popolazione_65_oltre": 42934,
+            "popolazione_80_oltre": 14289,
+            "indice_vecchiaia": 266.6,
             "indice_dipendenza": 63,
-            "anno_famiglie": 2024,
-            "famiglie": 72093,
-            "popolazione_in_famiglia": 151882,
-            "componenti_medi_famiglia": 2.11
+            "anno_famiglie": 2025,
+            "famiglie": 72040,
+            "popolazione_in_famiglia": 151338,
+            "componenti_medi_famiglia": 2.1
         },
         "agevolazioni": {
             "comune_istat": 49009,
@@ -6667,9 +6667,9 @@
         ],
         "popolazione": {
             "comune_istat": 49010,
-            "popolazione_maschile": 998,
-            "popolazione_femminile": 1051,
-            "popolazione_totale": 2049,
+            "popolazione_maschile": 1003,
+            "popolazione_femminile": 1048,
+            "popolazione_totale": 2051,
             "densita_abitativa": 45.28,
             "grado_urbanizzazione": 3
         },
@@ -6859,22 +6859,22 @@
             "classe_oltre_120000_ammontare": null,
             "reddito_complessivo_medio": 23381,
             "reddito_imponibile_medio": 21164,
-            "reddito_per_abitante": 19433
+            "reddito_per_abitante": 19414
         },
         "demografia": {
             "comune_istat": 49010,
             "data_riferimento": "2026-01-01",
-            "eta_media": 52.3,
-            "popolazione_0_14": 170,
-            "popolazione_15_64": 1217,
-            "popolazione_65_oltre": 662,
-            "popolazione_80_oltre": 224,
-            "indice_vecchiaia": 389.4,
-            "indice_dipendenza": 68.4,
-            "anno_famiglie": 2024,
-            "famiglie": 1124,
-            "popolazione_in_famiglia": 2047,
-            "componenti_medi_famiglia": 1.82
+            "eta_media": 52.5,
+            "popolazione_0_14": 164,
+            "popolazione_15_64": 1220,
+            "popolazione_65_oltre": 667,
+            "popolazione_80_oltre": 226,
+            "indice_vecchiaia": 406.7,
+            "indice_dipendenza": 68.1,
+            "anno_famiglie": 2025,
+            "famiglie": 1127,
+            "popolazione_in_famiglia": 2038,
+            "componenti_medi_famiglia": 1.81
         },
         "agevolazioni": {
             "comune_istat": 49010,
@@ -7019,9 +7019,9 @@
         ],
         "popolazione": {
             "comune_istat": 49011,
-            "popolazione_maschile": 913,
-            "popolazione_femminile": 939,
-            "popolazione_totale": 1852,
+            "popolazione_maschile": 915,
+            "popolazione_femminile": 936,
+            "popolazione_totale": 1851,
             "densita_abitativa": 319.45,
             "grado_urbanizzazione": 3
         },
@@ -7211,22 +7211,22 @@
             "classe_oltre_120000_ammontare": 3756867,
             "reddito_complessivo_medio": 24900,
             "reddito_imponibile_medio": 22869,
-            "reddito_per_abitante": 20920
+            "reddito_per_abitante": 20931
         },
         "demografia": {
             "comune_istat": 49011,
             "data_riferimento": "2026-01-01",
-            "eta_media": 52.2,
-            "popolazione_0_14": 143,
-            "popolazione_15_64": 1124,
-            "popolazione_65_oltre": 585,
-            "popolazione_80_oltre": 195,
-            "indice_vecchiaia": 409.1,
-            "indice_dipendenza": 64.8,
-            "anno_famiglie": 2024,
-            "famiglie": 1005,
-            "popolazione_in_famiglia": 1870,
-            "componenti_medi_famiglia": 1.86
+            "eta_media": 52.3,
+            "popolazione_0_14": 140,
+            "popolazione_15_64": 1121,
+            "popolazione_65_oltre": 590,
+            "popolazione_80_oltre": 193,
+            "indice_vecchiaia": 421.4,
+            "indice_dipendenza": 65.1,
+            "anno_famiglie": 2025,
+            "famiglie": 986,
+            "popolazione_in_famiglia": 1846,
+            "componenti_medi_famiglia": 1.87
         },
         "agevolazioni": {
             "comune_istat": 49011,
@@ -8012,9 +8012,9 @@
         ],
         "popolazione": {
             "comune_istat": 49012,
-            "popolazione_maschile": 15922,
-            "popolazione_femminile": 16452,
-            "popolazione_totale": 32374,
+            "popolazione_maschile": 15901,
+            "popolazione_femminile": 16423,
+            "popolazione_totale": 32324,
             "densita_abitativa": 247.57,
             "grado_urbanizzazione": 2
         },
@@ -8204,22 +8204,22 @@
             "classe_oltre_120000_ammontare": 27308678,
             "reddito_complessivo_medio": 23600,
             "reddito_imponibile_medio": 22748,
-            "reddito_per_abitante": 18285
+            "reddito_per_abitante": 18313
         },
         "demografia": {
             "comune_istat": 49012,
             "data_riferimento": "2026-01-01",
-            "eta_media": 50.8,
-            "popolazione_0_14": 2922,
-            "popolazione_15_64": 19402,
-            "popolazione_65_oltre": 10050,
-            "popolazione_80_oltre": 3747,
-            "indice_vecchiaia": 343.9,
-            "indice_dipendenza": 66.9,
-            "anno_famiglie": 2024,
-            "famiglie": 16131,
-            "popolazione_in_famiglia": 31740,
-            "componenti_medi_famiglia": 1.97
+            "eta_media": 50.9,
+            "popolazione_0_14": 2935,
+            "popolazione_15_64": 19318,
+            "popolazione_65_oltre": 10071,
+            "popolazione_80_oltre": 3735,
+            "indice_vecchiaia": 343.1,
+            "indice_dipendenza": 67.3,
+            "anno_famiglie": 2025,
+            "famiglie": 16171,
+            "popolazione_in_famiglia": 31628,
+            "componenti_medi_famiglia": 1.96
         },
         "agevolazioni": {
             "comune_istat": 49012,
@@ -8451,9 +8451,9 @@
         ],
         "popolazione": {
             "comune_istat": 49013,
-            "popolazione_maschile": 1906,
-            "popolazione_femminile": 1781,
-            "popolazione_totale": 3687,
+            "popolazione_maschile": 1875,
+            "popolazione_femminile": 1779,
+            "popolazione_totale": 3654,
             "densita_abitativa": 275.34,
             "grado_urbanizzazione": 3
         },
@@ -8643,22 +8643,22 @@
             "classe_oltre_120000_ammontare": 8508140,
             "reddito_complessivo_medio": 24206,
             "reddito_imponibile_medio": 22734,
-            "reddito_per_abitante": 19026
+            "reddito_per_abitante": 19198
         },
         "demografia": {
             "comune_istat": 49013,
             "data_riferimento": "2026-01-01",
             "eta_media": 47.7,
-            "popolazione_0_14": 368,
-            "popolazione_15_64": 2454,
-            "popolazione_65_oltre": 865,
-            "popolazione_80_oltre": 244,
-            "indice_vecchiaia": 235.1,
-            "indice_dipendenza": 50.2,
-            "anno_famiglie": 2024,
-            "famiglie": 1711,
-            "popolazione_in_famiglia": 3506,
-            "componenti_medi_famiglia": 2.05
+            "popolazione_0_14": 361,
+            "popolazione_15_64": 2436,
+            "popolazione_65_oltre": 857,
+            "popolazione_80_oltre": 247,
+            "indice_vecchiaia": 237.4,
+            "indice_dipendenza": 50,
+            "anno_famiglie": 2025,
+            "famiglie": 1718,
+            "popolazione_in_famiglia": 3501,
+            "componenti_medi_famiglia": 2.04
         },
         "agevolazioni": {
             "comune_istat": 49013,
@@ -9340,8 +9340,8 @@
         ],
         "popolazione": {
             "comune_istat": 49014,
-            "popolazione_maschile": 5744,
-            "popolazione_femminile": 6004,
+            "popolazione_maschile": 5745,
+            "popolazione_femminile": 6003,
             "popolazione_totale": 11748,
             "densita_abitativa": 243.97,
             "grado_urbanizzazione": 2
@@ -9537,17 +9537,17 @@
         "demografia": {
             "comune_istat": 49014,
             "data_riferimento": "2026-01-01",
-            "eta_media": 48.8,
-            "popolazione_0_14": 1258,
-            "popolazione_15_64": 7323,
-            "popolazione_65_oltre": 3167,
-            "popolazione_80_oltre": 1062,
-            "indice_vecchiaia": 251.7,
-            "indice_dipendenza": 60.4,
-            "anno_famiglie": 2024,
-            "famiglie": 5731,
-            "popolazione_in_famiglia": 11748,
-            "componenti_medi_famiglia": 2.05
+            "eta_media": 48.9,
+            "popolazione_0_14": 1250,
+            "popolazione_15_64": 7342,
+            "popolazione_65_oltre": 3156,
+            "popolazione_80_oltre": 1049,
+            "indice_vecchiaia": 252.5,
+            "indice_dipendenza": 60,
+            "anno_famiglie": 2025,
+            "famiglie": 5748,
+            "popolazione_in_famiglia": 11721,
+            "componenti_medi_famiglia": 2.04
         },
         "agevolazioni": {
             "comune_istat": 49014,
@@ -9870,9 +9870,9 @@
         ],
         "popolazione": {
             "comune_istat": 49017,
-            "popolazione_maschile": 14631,
-            "popolazione_femminile": 15472,
-            "popolazione_totale": 30103,
+            "popolazione_maschile": 14607,
+            "popolazione_femminile": 15438,
+            "popolazione_totale": 30045,
             "densita_abitativa": 249.07,
             "grado_urbanizzazione": 2
         },
@@ -10062,21 +10062,21 @@
             "classe_oltre_120000_ammontare": null,
             "reddito_complessivo_medio": 25739,
             "reddito_imponibile_medio": 24778,
-            "reddito_per_abitante": 19571
+            "reddito_per_abitante": 19609
         },
         "demografia": {
             "comune_istat": 49017,
             "data_riferimento": "2026-01-01",
-            "eta_media": 50.7,
-            "popolazione_0_14": 2806,
-            "popolazione_15_64": 18221,
-            "popolazione_65_oltre": 9076,
-            "popolazione_80_oltre": 3112,
-            "indice_vecchiaia": 323.4,
-            "indice_dipendenza": 65.2,
-            "anno_famiglie": 2024,
-            "famiglie": 15390,
-            "popolazione_in_famiglia": 30017,
+            "eta_media": 50.8,
+            "popolazione_0_14": 2793,
+            "popolazione_15_64": 18139,
+            "popolazione_65_oltre": 9113,
+            "popolazione_80_oltre": 3078,
+            "indice_vecchiaia": 326.3,
+            "indice_dipendenza": 65.6,
+            "anno_famiglie": 2025,
+            "famiglie": 15393,
+            "popolazione_in_famiglia": 29955,
             "componenti_medi_famiglia": 1.95
         },
         "agevolazioni": {
@@ -10350,9 +10350,9 @@
         ],
         "popolazione": {
             "comune_istat": 49018,
-            "popolazione_maschile": 2997,
-            "popolazione_femminile": 3345,
-            "popolazione_totale": 6342,
+            "popolazione_maschile": 2998,
+            "popolazione_femminile": 3338,
+            "popolazione_totale": 6336,
             "densita_abitativa": 191.47,
             "grado_urbanizzazione": 2
         },
@@ -10542,22 +10542,22 @@
             "classe_oltre_120000_ammontare": null,
             "reddito_complessivo_medio": 25111,
             "reddito_imponibile_medio": 23402,
-            "reddito_per_abitante": 19908
+            "reddito_per_abitante": 19927
         },
         "demografia": {
             "comune_istat": 49018,
             "data_riferimento": "2026-01-01",
-            "eta_media": 51.9,
-            "popolazione_0_14": 590,
-            "popolazione_15_64": 3651,
-            "popolazione_65_oltre": 2101,
-            "popolazione_80_oltre": 764,
-            "indice_vecchiaia": 356.1,
-            "indice_dipendenza": 73.7,
-            "anno_famiglie": 2024,
-            "famiglie": 3186,
-            "popolazione_in_famiglia": 6370,
-            "componenti_medi_famiglia": 2
+            "eta_media": 52.3,
+            "popolazione_0_14": 579,
+            "popolazione_15_64": 3627,
+            "popolazione_65_oltre": 2130,
+            "popolazione_80_oltre": 759,
+            "indice_vecchiaia": 367.9,
+            "indice_dipendenza": 74.7,
+            "anno_famiglie": 2025,
+            "famiglie": 3192,
+            "popolazione_in_famiglia": 6336,
+            "componenti_medi_famiglia": 1.98
         },
         "agevolazioni": {
             "comune_istat": 49018,
@@ -10755,9 +10755,9 @@
         ],
         "popolazione": {
             "comune_istat": 49019,
-            "popolazione_maschile": 278,
+            "popolazione_maschile": 276,
             "popolazione_femminile": 276,
-            "popolazione_totale": 554,
+            "popolazione_totale": 552,
             "densita_abitativa": 19.21,
             "grado_urbanizzazione": 3
         },
@@ -10947,21 +10947,21 @@
             "classe_oltre_120000_ammontare": null,
             "reddito_complessivo_medio": 18804,
             "reddito_imponibile_medio": 18446,
-            "reddito_per_abitante": 12797
+            "reddito_per_abitante": 12843
         },
         "demografia": {
             "comune_istat": 49019,
             "data_riferimento": "2026-01-01",
-            "eta_media": 46.2,
-            "popolazione_0_14": 66,
-            "popolazione_15_64": 356,
-            "popolazione_65_oltre": 132,
-            "popolazione_80_oltre": 33,
-            "indice_vecchiaia": 200,
-            "indice_dipendenza": 55.6,
-            "anno_famiglie": 2024,
-            "famiglie": 248,
-            "popolazione_in_famiglia": 484,
+            "eta_media": 46.6,
+            "popolazione_0_14": 62,
+            "popolazione_15_64": 355,
+            "popolazione_65_oltre": 135,
+            "popolazione_80_oltre": 32,
+            "indice_vecchiaia": 217.7,
+            "indice_dipendenza": 55.5,
+            "anno_famiglie": 2025,
+            "famiglie": 257,
+            "popolazione_in_famiglia": 500,
             "componenti_medi_famiglia": 1.95
         },
         "agevolazioni": {
@@ -11167,9 +11167,9 @@
         ],
         "popolazione": {
             "comune_istat": 49020,
-            "popolazione_maschile": 1436,
-            "popolazione_femminile": 1466,
-            "popolazione_totale": 2902,
+            "popolazione_maschile": 1439,
+            "popolazione_femminile": 1471,
+            "popolazione_totale": 2910,
             "densita_abitativa": 31.37,
             "grado_urbanizzazione": 3
         },
@@ -11359,22 +11359,22 @@
             "classe_oltre_120000_ammontare": null,
             "reddito_complessivo_medio": 20685,
             "reddito_imponibile_medio": 19811,
-            "reddito_per_abitante": 16629
+            "reddito_per_abitante": 16583
         },
         "demografia": {
             "comune_istat": 49020,
             "data_riferimento": "2026-01-01",
-            "eta_media": 50.3,
-            "popolazione_0_14": 280,
-            "popolazione_15_64": 1719,
-            "popolazione_65_oltre": 903,
-            "popolazione_80_oltre": 318,
-            "indice_vecchiaia": 322.5,
-            "indice_dipendenza": 68.8,
-            "anno_famiglie": 2024,
-            "famiglie": 1396,
-            "popolazione_in_famiglia": 2891,
-            "componenti_medi_famiglia": 2.07
+            "eta_media": 50.5,
+            "popolazione_0_14": 276,
+            "popolazione_15_64": 1715,
+            "popolazione_65_oltre": 919,
+            "popolazione_80_oltre": 327,
+            "indice_vecchiaia": 333,
+            "indice_dipendenza": 69.7,
+            "anno_famiglie": 2025,
+            "famiglie": 1403,
+            "popolazione_in_famiglia": 2893,
+            "componenti_medi_famiglia": 2.06
         },
         "agevolazioni": {
             "comune_istat": 49020,
@@ -11699,9 +11699,9 @@
         ],
         "popolazione": {
             "comune_istat": 49021,
-            "popolazione_maschile": 1743,
-            "popolazione_femminile": 1684,
-            "popolazione_totale": 3427,
+            "popolazione_maschile": 1739,
+            "popolazione_femminile": 1677,
+            "popolazione_totale": 3416,
             "densita_abitativa": 93.32,
             "grado_urbanizzazione": 3
         },
@@ -11891,21 +11891,21 @@
             "classe_oltre_120000_ammontare": 3373330,
             "reddito_complessivo_medio": 23200,
             "reddito_imponibile_medio": 22047,
-            "reddito_per_abitante": 18285
+            "reddito_per_abitante": 18344
         },
         "demografia": {
             "comune_istat": 49021,
             "data_riferimento": "2026-01-01",
-            "eta_media": 52.1,
-            "popolazione_0_14": 268,
-            "popolazione_15_64": 2065,
-            "popolazione_65_oltre": 1094,
-            "popolazione_80_oltre": 353,
-            "indice_vecchiaia": 408.2,
-            "indice_dipendenza": 66,
-            "anno_famiglie": 2024,
-            "famiglie": 1914,
-            "popolazione_in_famiglia": 3409,
+            "eta_media": 52,
+            "popolazione_0_14": 260,
+            "popolazione_15_64": 2073,
+            "popolazione_65_oltre": 1083,
+            "popolazione_80_oltre": 342,
+            "indice_vecchiaia": 416.5,
+            "indice_dipendenza": 64.8,
+            "anno_famiglie": 2025,
+            "famiglie": 1919,
+            "popolazione_in_famiglia": 3416,
             "componenti_medi_famiglia": 1.78
         },
         "agevolazioni": {

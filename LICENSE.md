@@ -1,6 +1,6 @@
 # Licenza d'Uso — Pacchetto Dati Evolvify
 
-**Versione 2026.12.002 — 14 Dicembre 2026**
+**Versione 2026.12.003 — 21 Dicembre 2026**
 
 Questo documento disciplina i termini e le condizioni di utilizzo del pacchetto dati
 distribuito da **Evolvify** ("Licenziante").

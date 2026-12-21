@@ -1,13 +1,13 @@
 # Changelog - Licenza: DEMO
 
-## v2026.12 — 14/12/2026
+## v2026.12 — 21/12/2026
 
 Elenco delle tabelle e dei cambiamenti rispetto alla versione precedente.
 
 | Tabella | Totali | Nuovi | Aggiornati | Rimossi |
 |---|---:|---:|---:|---:|
-| data_comuni | 7894 | 0 | 31 | 0 |
-| data_comuni_popolazione | 7894 | 0 | 0 | 0 |
+| data_comuni | 7894 | 0 | 5 | 0 |
+| data_comuni_popolazione | 7894 | 0 | 7296 | 0 |
 | data_comuni_cap | 8819 | 0 | 0 | 0 |
 | data_comuni_cap_vecchi | 49 | 0 | 0 | 0 |
 | data_comuni_ambiente | 7894 | 0 | 0 | 0 |
@@ -16,25 +16,59 @@ Elenco delle tabelle e dei cambiamenti rispetto alla versione precedente.
 | data_comuni_soppressi | 2637 | 0 | 0 | 0 |
 | data_comuni_frazioni | 69003 | 0 | 0 | 0 |
 | data_comuni_confinanti | 46956 | 0 | 0 | 0 |
-| data_comuni_fatturazione | 28035 | 6 | 21 | 8 |
-| data_comuni_energia | 7894 | 0 | 0 | 0 |
+| data_comuni_fatturazione | 28067 | 40 | 4 | 8 |
+| data_comuni_energia | 7894 | 0 | 1 | 0 |
 | data_comuni_raccordo | 9432 | 0 | 0 | 0 |
-| data_comuni_uffici | 51610 | 14 | 52 | 5 |
+| data_comuni_uffici | 51623 | 26 | 50 | 13 |
 | data_comuni_rischio | 7894 | 0 | 0 | 0 |
 | data_comuni_amministrazione | 7880 | 0 | 0 | 0 |
-| data_comuni_redditi | 7894 | 0 | 0 | 0 |
-| data_comuni_demografia | 7894 | 0 | 0 | 0 |
+| data_comuni_redditi | 7894 | 0 | 6964 | 0 |
+| data_comuni_demografia | 7894 | 0 | 7894 | 0 |
 | data_comuni_agevolazioni | 7894 | 0 | 0 | 0 |
 | data_province | 110 | 0 | 0 | 0 |
-| data_province_popolazione | 110 | 0 | 0 | 0 |
+| data_province_popolazione | 110 | 0 | 110 | 0 |
 | data_province_ambiente | 110 | 0 | 0 | 0 |
 | data_province_geo | 110 | 0 | 0 | 0 |
 | data_regioni | 20 | 0 | 0 | 0 |
-| data_regioni_popolazione | 20 | 0 | 0 | 0 |
+| data_regioni_popolazione | 20 | 0 | 20 | 0 |
 | data_regioni_ambiente | 20 | 0 | 0 | 0 |
 | data_regioni_geo | 20 | 0 | 0 | 0 |
 | data_zone | 5 | 0 | 0 | 0 |
 | data_nazioni | 253 | 0 | 0 | 0 |
+
+## v2026.12 — 14/12/2026
+
+| Tabella | Totali | Nuovi | Aggiornati | Rimossi |
+|---|---:|---:|---:|---:|
+| data_zone | 5 | 0 | 0 | 0 |
+| data_comuni | 7894 | 0 | 31 | 0 |
+| data_nazioni | 253 | 0 | 0 | 0 |
+| data_regioni | 20 | 0 | 0 | 0 |
+| data_province | 110 | 0 | 0 | 0 |
+| data_comuni_cap | 8819 | 0 | 0 | 0 |
+| data_comuni_geo | 7894 | 0 | 0 | 0 |
+| data_regioni_geo | 20 | 0 | 0 | 0 |
+| data_province_geo | 110 | 0 | 0 | 0 |
+| data_comuni_solare | 947280 | 0 | 0 | 0 |
+| data_comuni_uffici | 51610 | 14 | 52 | 5 |
+| data_comuni_energia | 7894 | 0 | 0 | 0 |
+| data_comuni_redditi | 7894 | 0 | 0 | 0 |
+| data_comuni_rischio | 7894 | 0 | 0 | 0 |
+| data_comuni_ambiente | 7894 | 0 | 0 | 0 |
+| data_comuni_frazioni | 69003 | 0 | 0 | 0 |
+| data_comuni_raccordo | 9432 | 0 | 0 | 0 |
+| data_comuni_soppressi | 2637 | 0 | 0 | 0 |
+| data_regioni_ambiente | 20 | 0 | 0 | 0 |
+| data_comuni_cap_vecchi | 49 | 0 | 0 | 0 |
+| data_comuni_confinanti | 46956 | 0 | 0 | 0 |
+| data_comuni_demografia | 7894 | 0 | 0 | 0 |
+| data_province_ambiente | 110 | 0 | 0 | 0 |
+| data_comuni_popolazione | 7894 | 0 | 0 | 0 |
+| data_comuni_agevolazioni | 7894 | 0 | 0 | 0 |
+| data_comuni_fatturazione | 28035 | 6 | 21 | 8 |
+| data_regioni_popolazione | 20 | 0 | 0 | 0 |
+| data_province_popolazione | 110 | 0 | 0 | 0 |
+| data_comuni_amministrazione | 7880 | 0 | 0 | 0 |
 
 ## v2026.12 — 07/12/2026
 

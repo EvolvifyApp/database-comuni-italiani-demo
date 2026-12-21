@@ -21,10 +21,10 @@
         "comune_sede_istat": 49009,
         "popolazione": {
             "provincia_istat": 49,
-            "popolazione_maschile": 158041,
-            "popolazione_femminile": 166852,
-            "popolazione_totale": 324893,
-            "densita_abitativa": 267.39
+            "popolazione_maschile": 158101,
+            "popolazione_femminile": 166939,
+            "popolazione_totale": 325040,
+            "densita_abitativa": 267.51
         },
         "geo": {
             "provincia_istat": 49,
