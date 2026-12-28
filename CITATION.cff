@@ -6,8 +6,8 @@ abstract: "Estratto gratuito del Database Comuni Italiani: i comuni di una provi
 authors:
   - name: "Evolvify"
     website: "https://databasecomuniitaliani.it"
-version: "2026.12.003"
-date-released: "2026-12-21"
+version: "2026.12.004"
+date-released: "2026-12-28"
 url: "https://databasecomuniitaliani.it/"
 repository-code: "https://github.com/EvolvifyApp/database-comuni-italiani-demo"
 license-url: "https://databasecomuniitaliani.it/terms"
